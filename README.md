@@ -1,4 +1,4 @@
-# Bidirectional-Visitor-Counting-Systems-For-Smart-Energy-Management
+
 # Bidirectional Visitor Counting System for Smart Energy Management
 
 A **Bidirectional Visitor Counting System for Smart Energy Management** is an Arduino-based automation project designed to monitor the number of people entering and leaving a room and automatically control electrical appliances based on room occupancy.
