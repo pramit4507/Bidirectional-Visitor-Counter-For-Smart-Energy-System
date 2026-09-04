@@ -117,17 +117,3 @@ The project can be developed using:
           ┌───────────────┐
           │   IR Sensor B │
           └───────────────┘
-
-###🔮 Conclusion
-
-The Bidirectional Visitor Counting System for Smart Energy Management demonstrates how simple embedded systems can be used to solve practical energy-management problems. By combining an Arduino Uno, two IR sensors, an LCD display, and a relay-controlled appliance, the system can determine room occupancy and automatically control electrical devices.
-
-The project provides a simple and cost-effective approach to reducing unnecessary energy consumption while also demonstrating important concepts such as sensor interfacing, embedded programming, automation, real-time monitoring, and occupancy-based control.
-
-With future integration of IoT, cloud platforms, energy-monitoring sensors, and mobile applications, this basic prototype can be developed into a more advanced smart energy management system for modern buildings.
-
-###👨‍💻 Author
-
-Pramit
-
-This project was developed as an academic/mini-project to demonstrate the application of Arduino-based automation for smart energy management.
